@@ -1,0 +1,26 @@
+# Build
+build/
+bin/
+*.o
+*.obj
+*.exe
+*.out
+
+# Benchmark / profiling artifacts (regenerated locally)
+results/*.csv
+results/*.png
+results/*.ncu-rep
+results/*.nsys-rep
+results/*.sqlite
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
